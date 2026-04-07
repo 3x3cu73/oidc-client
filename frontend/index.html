@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!--
+  Sign-in landing page (frontend only).
+  {{APP_NAME}} is replaced by server.mjs → renderTemplate('index.html', { APP_NAME }).
+  “Sign in” goes to GET /auth (backend starts the OIDC redirect).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="page-center">
+  <h1>{{APP_NAME}}</h1>
+  <a class="btn" href="/auth">Sign in</a>
+</body>
+</html>

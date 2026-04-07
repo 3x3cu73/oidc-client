@@ -1,0 +1,65 @@
+/*
+ * Demo OIDC app — presentation only.
+ * Routes and OIDC logic: ../server.mjs
+ */
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* Centered “card-like” pages: sign-in, welcome, small errors */
+body.page-center {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  font-family: system-ui, sans-serif;
+  background: #0f1419;
+  color: #e7e9ea;
+}
+
+body.page-center h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+body.page-center p {
+  font-size: 1rem;
+}
+
+/* Primary action: looks like a button, remains a normal link (GET /auth) */
+a.btn {
+  display: inline-block;
+  padding: 0.65rem 1.4rem;
+  background: #1d9bf0;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+a.btn:hover {
+  background: #1a8cd8;
+}
+
+/* Server error page: readable wrapped message */
+body.page-error {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+  background: #0f1419;
+  color: #e7e9ea;
+  padding: 1rem;
+}
+
+body.page-error pre {
+  white-space: pre-wrap;
+  max-width: 40rem;
+}
